@@ -360,4 +360,4 @@ app.config["SQLALCHEMY_DATABASE_URI"] = os.getenv(
 - Authentication / Authorization
 - Logging
 - Dockerfile
-- CI/CD workflow
+- CI/CD workflow# flask-rest-demo
