@@ -1,0 +1,22 @@
+# Python virtual environment
+.env/
+.venv/
+venv/
+
+# Environment variables
+.env.local
+.env.production
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Flask / SQLite local files
+instance/
+*.db
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
